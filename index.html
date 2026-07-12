@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Personal academic homepage of Shengtang Li, a master's student in computer science at Central South University."
+    />
+    <title>Shengtang Li | Personal Homepage</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="site-logo" href="#home" aria-label="Shengtang Li homepage">
+        <span class="logo-mark">SL</span>
+        <span class="logo-text">Shengtang Li</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="intro" id="home" aria-labelledby="intro-title">
+        <svg
+          class="intro-network"
+          viewBox="0 0 1200 720"
+          role="img"
+          aria-labelledby="network-title network-desc"
+        >
+          <title id="network-title">Abstract research network</title>
+          <desc id="network-desc">
+            A geometric network representing connections between machine learning,
+            algorithms, and theory.
+          </desc>
+          <defs>
+            <linearGradient id="lineGradient" x1="0" x2="1" y1="0" y2="1">
+              <stop offset="0%" stop-color="#2f6f5e" />
+              <stop offset="52%" stop-color="#3467a7" />
+              <stop offset="100%" stop-color="#c56b52" />
+            </linearGradient>
+          </defs>
+          <path
+            d="M104 565 C220 430 282 348 416 370 C542 391 590 219 728 242 C874 266 930 118 1086 154"
+            fill="none"
+            stroke="url(#lineGradient)"
+            stroke-width="5"
+            stroke-linecap="round"
+          />
+          <path
+            d="M158 178 C307 250 350 118 477 180 C602 242 612 405 760 425 C903 444 947 325 1068 392"
+            fill="none"
+            stroke="#d5ded6"
+            stroke-width="3"
+            stroke-linecap="round"
+          />
+          <path
+            d="M212 533 L416 370 L477 180 L728 242 L760 425 L1040 530"
+            fill="none"
+            stroke="#dfe6e2"
+            stroke-width="2"
+          />
+          <g class="network-node primary">
+            <circle cx="416" cy="370" r="18" />
+            <text x="416" y="410">ML</text>
+          </g>
+          <g class="network-node secondary">
+            <circle cx="728" cy="242" r="15" />
+            <text x="728" y="282">Theory</text>
+          </g>
+          <g class="network-node accent">
+            <circle cx="760" cy="425" r="15" />
+            <text x="760" y="465">Algorithms</text>
+          </g>
+          <circle cx="158" cy="178" r="9" fill="#3467a7" />
+          <circle cx="212" cy="533" r="11" fill="#2f6f5e" />
+          <circle cx="477" cy="180" r="12" fill="#c56b52" />
+          <circle cx="1040" cy="530" r="10" fill="#3467a7" />
+          <circle cx="1086" cy="154" r="13" fill="#2f6f5e" />
+          <circle cx="1068" cy="392" r="9" fill="#c56b52" />
+        </svg>
+
+        <div class="intro-content">
+          <p class="eyebrow">Hunan, China / Central South University</p>
+          <h1 id="intro-title">Shengtang Li</h1>
+          <p class="intro-lead">
+            Master's student in computer science, interested in machine learning,
+            algorithmic theory, and the mathematical structure behind intelligent
+            systems.
+          </p>
+          <div class="intro-actions" aria-label="Page shortcuts">
+            <a class="button primary-button" href="#research">View Research</a>
+            <a class="button secondary-button" href="#contact">Get in Touch</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section about-section" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="section-kicker">About</p>
+          <h2 id="about-title">Building a rigorous path into machine learning.</h2>
+        </div>
+        <div class="section-body">
+          <p>
+            I am Shengtang Li, from Hunan, China. In 2025, I began my master's
+            study at the School of Computer Science, Central South University.
+            My academic interests focus on machine learning, algorithmic theory,
+            and the principles that make computational methods reliable,
+            efficient, and interpretable.
+          </p>
+          <p>
+            I enjoy problems that connect mathematical reasoning with practical
+            learning systems. My current goal is to develop a strong foundation
+            in algorithms, optimization, and theoretical tools for understanding
+            modern machine learning.
+          </p>
+        </div>
+      </section>
+
+      <section class="content-section research-section" id="research" aria-labelledby="research-title">
+        <div class="section-heading">
+          <p class="section-kicker">Research</p>
+          <h2 id="research-title">Interests</h2>
+        </div>
+        <div class="research-grid">
+          <article class="research-card">
+            <span class="card-index">01</span>
+            <h3>Machine Learning</h3>
+            <p>
+              Learning algorithms, model behavior, generalization, and the
+              foundations of data-driven decision systems.
+            </p>
+          </article>
+          <article class="research-card">
+            <span class="card-index">02</span>
+            <h3>Algorithmic Theory</h3>
+            <p>
+              Theoretical analysis of algorithms, efficiency, complexity, and
+              provable guarantees for computational methods.
+            </p>
+          </article>
+          <article class="research-card">
+            <span class="card-index">03</span>
+            <h3>Optimization</h3>
+            <p>
+              Optimization ideas for learning, including convergence behavior,
+              numerical methods, and robust problem formulations.
+            </p>
+          </article>
+          <article class="research-card">
+            <span class="card-index">04</span>
+            <h3>Mathematical Modeling</h3>
+            <p>
+              Using probability, statistics, and discrete mathematics to study
+              structured computational problems.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section education-section" id="education" aria-labelledby="education-title">
+        <div class="section-heading">
+          <p class="section-kicker">Education</p>
+          <h2 id="education-title">Academic Background</h2>
+        </div>
+        <div class="timeline" aria-label="Education timeline">
+          <article class="timeline-item">
+            <div class="timeline-date">2025 - Present</div>
+            <div class="timeline-content">
+              <h3>Master's Student in Computer Science</h3>
+              <p>School of Computer Science, Central South University</p>
+              <p>Changsha, Hunan, China</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section work-section" aria-labelledby="work-title">
+        <div class="section-heading">
+          <p class="section-kicker">Focus</p>
+          <h2 id="work-title">Current Direction</h2>
+        </div>
+        <div class="focus-list">
+          <p>Studying core methods in machine learning and algorithm analysis.</p>
+          <p>Exploring theoretical perspectives on model performance and reliability.</p>
+          <p>Preparing research notes, projects, and publications for future updates.</p>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div>
+          <p class="section-kicker">Contact</p>
+          <h2 id="contact-title">Open to academic conversations and collaboration.</h2>
+        </div>
+        <div class="contact-actions">
+          <a class="button primary-button" href="mailto:shengtangli62@gmail.com">shengtangli62@gmail.com</a>
+          <a class="button secondary-button" href="https://github.com/your-github-username">GitHub</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Copyright 2026 Shengtang Li. Built for GitHub Pages.</p>
+    </footer>
+  </body>
+</html>
